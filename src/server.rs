@@ -77,8 +77,8 @@ pub async fn build_state(core: sentin8::shell::ServiceCore) -> anyhow::Result<ha
         policy: policy_engine,
     };
 
-    // Spawn the materialization consumers (one SSE loop per family;
-    // WH-2) - the delivery fan-out rides on the events table.
+    // Spawn the materialization consumers (one SSE loop per family)
+    // - the delivery fan-out rides on the events table.
     crate::consumers::spawn_consumers(state.clone());
 
     Ok(state)

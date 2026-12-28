@@ -3,7 +3,7 @@
 // SPDX-FileCopyrightText: Copyright Contributors to the Bill8:Webhooks
 // SPDX-License-Identifier: Apache-2.0
 
-//! Sentin8:Bus consumers for Bill8:Webhooks (WH-2) - event
+//! Sentin8:Bus consumers for Bill8:Webhooks - event
 //! materialization: consumes the vertical's families, dedupes by event
 //! id, and stores the envelope; the delivery worker fans out to the
 //! subscribed endpoints (see delivery.rs for the signed-delivery path).
